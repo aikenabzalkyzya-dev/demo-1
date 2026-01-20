@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Manage landing page</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="font-medium">
+  <header class="max-w-6xl mx-auto px-6 py-8">
+    <nav class="flex items-center justify-between">
+      <div class="flex items-center">
+        <img src="images/logo.svg" alt="Manage logo" class="h-6" />
+      </div> 
+      <div class="hidden md:flex items-center gap-8 text-sm text-gray-600">
+        <p class=">Pricing</p>
+        <p class="">Product</p>
+        <p class="">About Us</p>
+        <p class="">Careers</p>
+        <p class="">Community</p>
+        <button class="ml-6 bg-brand text-white px-4 py-2 rounded-full shadow-sm bg-orange-600">Get Started</button>
+      </div>
+      <button class="md:hidden text-gray-600" aria-label="Open menu">Menu</button>
+    </nav>
+  </header>
+
+  <main class="w-full px-6">
+    <section class="grid md:grid-cols-2 items-center gap-10 py-12">
+      <div class="space-y-6">
+        <h1 class="text-3xl md:text-5xl font-extrabold leading-tight">
+          Bring everyone<br/> together to build<br/> better products.
+        </h1>
+        <p class="text-gray-500 max-w-md">
+          Manage makes it simple for software teams to plan day-to-day tasks while keeping the larger team goals in view.
+        </p>
+        <div>
+          <button class=" text-white px-6 py-3 rounded-full shadow-md bg-orange-600">Get Started</button>
+        </div>
+      </div>
+
+      <div class="relative flex justify-center md:justify-end">
+        <img src="images/bg-tablet-pattern.svg"  class="hidden md:block absolute -left-16 -top-16 w-56 opacity-20 pointer-events-none" />
+        <img src="images/illustration-intro.svg"  class="w-80 md:w-[540px]" />
+      </div>
+    </section>
+  
+    <section class="py-12 grid md:grid-cols-2 gap-8">
+      <div class="space-y-6">
+        <h2 class="text-2xl md:text-3xl font-bold">What’s different about Manage?</h2>
+        <p class="text-gray-500 max-w-sm">
+          Manage provides all the functionality your team needs, without the complexity. Our software is tailor-made for modern digital product teams.
+        </p>
+      </div>
+
+      <div class="space-y-6">
+        <div class="flex gap-6">
+          <div class="flex-shrink-0">
+            <div class="bg-orange-600 text-white rounded-full w-15 h-10 flex items-center justify-center font-bold">01</div>
+          </div>
+          <div>
+            <h3 class="font-semibold">Track company-wide progress</h3>
+            <p class="text-gray-500 text-sm">
+              See how your day-to-day tasks fit into the wider vision. Go from tracking progress at the milestone level all the way down to the smallest of details.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex gap-6">
+          <div class="flex-shrink-0">
+            <div class="bg-orange-600 text-white rounded-full w-15 h-10 flex items-center justify-center font-bold">02</div>
+          </div>
+          <div>
+            <h3 class="font-semibold">Advanced built-in reports</h3>
+            <p class="text-gray-500 text-sm">
+              Set internal delivery estimates and track progress toward company goals with a customisable dashboard.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex gap-6">
+          <div class="flex-shrink-0">
+            <div class="bg-orange-600 text-white rounded-full w-15 h-10 flex items-center justify-center font-bold">03</div>
+          </div>
+          <div>
+            <h3 class="font-semibold">Everything you need in one place</h3>
+            <p class="text-gray-500 text-sm">
+              Stop jumping from one service to another. Manage offers an all-in-one productivity solution for teams.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-12">
+      <h3 class="text-center text-2xl font-bold mb-10">What they’ve said</h3>
+      <div class="grid md:grid-cols-3 gap-6">
+        <figure class="bg-white p-6 rounded-lg shadow-sm text-center">
+          <img src="images/avatar-anisha.png"  class="mx-auto w-12 h-12 rounded-full -mt-10 mb-4" />
+          <h3 class="font-semibold">Anisha Li<h3>
+          <p class="text-gray-500 text-sm mt-2">“Manage has supercharged our team’s workflow. The ability to maintain visibility on larger milestones keeps everyone motivated.”</p>
+        </figure>
+
+        <figure class="bg-white p-6 rounded-lg shadow-sm text-center">
+          <img src="images/avatar-ali.png" class="mx-auto w-12 h-12 rounded-full -mt-10 mb-4" />
+          <figcaption class="font-semibold">Ali Bravo</figcaption>
+          <p class="text-gray-500 text-sm mt-2">“We have been able to cancel so many other subscriptions since using Manage. No more cross-channel confusion.”</p>
+        </figure>
+
+        <figure class="bg-white p-6 rounded-lg shadow-sm text-center">
+          <img src="images/avatar-richard.png"  class="mx-auto w-12 h-12 rounded-full -mt-10 mb-4" />
+          <figcaption class="font-semibold">Richard Watts</figcaption>
+          <p class="text-gray-500 text-sm mt-2">“Manage allows us to provide structure and process. It keeps us organized and focused.”</p>
+        </figure>
+      </div>
+    </section>
+
+       <div class="flex justify-center ">
+  <button class="text-white px-6 py-3 rounded-full shadow-md bg-orange-600">
+    Get Started
+  </button>
+</div>
+
+
+    <section class="w-full bg-orange-600 my-12 text-white px-8 py-12 flex flex-col md:flex-row items-center justify-between gap-6">
+      <h4 class="text-xl md:text-2xl font-bold">Simplify how your team<br>works today.</h4>
+      <button class="bg-white text-orange-600 px-5 py-2 rounded-full shadow-sm ">Get Started</button>
+    </section>
+
+  </main>
+
+  <footer class="bg-gray-900 text-gray-300 py-10 mt-12">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-4 gap-8">
+      <div>
+        <img src="images/logo.svg" alt="Manage" class="h-6 mb-4" />
+        <p class="text-sm">Copyright 2020. All Rights Reserved</p>
+      </div>
+
+      <div>
+        <div class="space-y-2 text-sm">
+          <li><a href="#" class="">Home</a></li>
+          <li><a href="#" class="">Pricing</a></li>
+          <li><a href="#" class="">Products</a></li>
+          <li><a href="#" class="">About Us</a></li>
+        </div>
+      </div>
+
+      <div>
+        <ul class="text-sm">
+          <li><a href="#" class="">Careers</a></li>
+          <li><a href="#" class="">Community</a></li>
+          <li><a href="#" class="">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <label class="text-sm block mb-2">Updates in your inbox…</label>
+        <div class="flex gap-2">
+          <input type="email" placeholder="Email address" class="w-full px-3 py-2 rounded-md text-gray-900 bg-white" />
+          <button class="bg-orange-600 text-white px-4 py-2 rounded-full">Go</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
